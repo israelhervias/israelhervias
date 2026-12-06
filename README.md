@@ -24,8 +24,6 @@ I currently work mainly with **Python, SQL, Microsoft Fabric, Databricks, Azure 
 
 ### Currently Working On
 
-- 🎯 Fabric Data Engineer Associate — **DP-700**
-
 - 🎯 Databricks Certified Data Engineer Associate
 ---
 
